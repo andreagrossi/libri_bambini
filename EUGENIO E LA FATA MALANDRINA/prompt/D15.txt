@@ -1,0 +1,24 @@
+D15 — Solo
+STATO: template; completare gli allegati mancanti prima della generazione.
+
+REFERENCE MANIFEST
+Allegare soltanto riferimenti pertinenti e assegnare a ciascuno numero, ID e ruolo. Riferimenti richiesti: STY-01.
+Personaggi necessari: EUG-R. Ambiente: PRATO. Schede mancanti o non approvate bloccano la produzione definitiva.
+Non citare FIRST/SECOND/THIRD finché il manifesto degli allegati non corrisponde alla chiamata reale.
+
+STYLE
+Very soft pale dry chalk pastel, visible directional hatching, powdery matte pigment, irregular edges and gaps of pure white paper. Low-saturation ochre, sage, powder blue and muted terracotta. Eugenio’s coral-red shirt is the strongest warm accent. Sparse dark-brown pastel facial marks, no separate contour line. Pure flat white background #FFFFFF. No digital glow, glossy rendering, airbrush gradients, added blush, pink nose, eye sparkle dots, lettering, logos or signature. Match the attached style reference; do not redesign it.
+
+BOOK LAYOUT
+One open picture-book spread, final layout ratio 1242:630. Use the attached composition sketch. No critical faces, hands, action contact points or lettering at the central fold. Keep designated text areas white. Layout notes in Italian follow; preserve their meaning.
+Rospo piccolo a destra x72 y70; testo a sinistra x10–37; molto bianco.
+
+SCENE
+Eugenio seduto piange, lontano dagli altri.
+
+CONTINUITY
+Usare vuoto e distanza. Nessuna pioggia aggiunta; il luogo resta riconoscibile con pochi segni.
+Identity comes from character sheets; architecture from SCU-01 with SCU-02 only where consistent. Older scene references control action only and never override approved identity or architecture. Do not mirror characters or architecture to change layout.
+
+OUTPUT
+Image only, no typography. Generate at a supported ratio close to the spread, or generate the planned illustration module with white surroundings; assemble at the exact book dimensions afterward without stretching. Check actual pixel dimensions.
